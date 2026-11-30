@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-11-30T01:20:00-08:00",
+  "sweptAt": "2026-11-30T12:56:00-08:00",
   "items": [
     {
       "kind": "event",
@@ -446,7 +446,25 @@
       "url": "https://luma.com/04nl0fob",
       "foundVia": "Web search for Luma hackathons in San Francisco, December 2026",
       "sourceUrl": "https://luma.com/04nl0fob"
+    },
+    {
+      "kind": "event",
+      "title": "AI Demo Series: The Grand Final",
+      "url": "https://www.startupgrind.com/events/details/startup-grind-silicon-valley-san-francisco-bay-area-presents-ai-demo-series-the-grand-final/",
+      "start": "2026-12-10T17:00:00-08:00",
+      "end": "2026-12-10T19:30:00-08:00",
+      "city": "San Francisco",
+      "venue": "Wells Fargo Bank, 333 Market Street",
+      "organizer": "Startup Grind Silicon Valley",
+      "type": "demo",
+      "note": "Final round of the 2026 monthly AI Demo Series: winners from each month give 3-minute live demos to investors. Doors 5pm, demos 5:30pm.",
+      "access": {
+        "kind": "ticket",
+        "labelOverride": "Get tickets"
+      },
+      "foundVia": "Web search (demo day San Francisco December 2026)",
+      "sourceUrl": "https://www.startupgrind.com/events/details/startup-grind-silicon-valley-san-francisco-bay-area-presents-ai-demo-series-the-grand-final/"
     }
   ],
-  "sweepCursor": 24
+  "sweepCursor": 32
 }

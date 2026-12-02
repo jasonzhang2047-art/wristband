@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-01T12:55:00-08:00",
+  "sweptAt": "2026-12-02T01:05:00-08:00",
   "items": [
     {
       "kind": "event",
@@ -157,14 +157,6 @@
       "url": "https://luma.com/band-ai-hacks-nov13-2026",
       "foundVia": "Luma search for San Francisco hackathons",
       "sourceUrl": "https://luma.com/band-ai-hacks-nov13-2026"
-    },
-    {
-      "kind": "news",
-      "date": "2026-11-02",
-      "title": "Fireworks ran a Deploy Buildathon with Microsoft and NVIDIA in San Francisco",
-      "body": "Teams of 2 to 5 deployed a model for a task of their choice, built an evaluation and tuned a tradeoff against a baseline in one day on Nov 2. Prizes were $10,000, $5,000 and $3,000 plus an NVIDIA DGX Spark; winners were not posted on the event page.",
-      "url": "https://luma.com/fireworks-8kmc",
-      "org": "Fireworks"
     },
     {
       "kind": "event",
@@ -456,7 +448,23 @@
       },
       "foundVia": "Web search (demo day San Francisco December 2026)",
       "sourceUrl": "https://www.startupgrind.com/events/details/startup-grind-silicon-valley-san-francisco-bay-area-presents-ai-demo-series-the-grand-final/"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-01",
+      "title": "HF0 held Demo Day for its F26 batch in San Francisco",
+      "body": "HF0 listed its F26 Demo Day for Dec 1, 3–6pm PT in San Francisco, closing the batch's 12-week residency.",
+      "url": "https://luma.com/xfbcdrvp",
+      "org": "HF0"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-01",
+      "title": "Berkeley Haas held the UC LAUNCH Accelerator Demo Day",
+      "body": "The Berkeley Haas Entrepreneurship Program listed UC LAUNCH Accelerator Demo Day for Dec 1, 10am–1:30pm PT at Haas School of Business; advance registration was full with a waitlist.",
+      "url": "https://luma.com/zoq3gagq",
+      "org": "Berkeley Haas"
     }
   ],
-  "sweepCursor": 8
+  "sweepCursor": 16
 }

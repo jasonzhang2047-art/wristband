@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-02T01:05:00-08:00",
+  "sweptAt": "2026-12-02T12:55:44-08:00",
   "items": [
     {
       "kind": "event",
@@ -464,7 +464,13 @@
       "body": "The Berkeley Haas Entrepreneurship Program listed UC LAUNCH Accelerator Demo Day for Dec 1, 10am–1:30pm PT at Haas School of Business; advance registration was full with a waitlist.",
       "url": "https://luma.com/zoq3gagq",
       "org": "Berkeley Haas"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/threat-intelligence-sprint-2026-sf",
+      "foundVia": "Luma search for San Francisco hackathons",
+      "sourceUrl": "https://luma.com/threat-intelligence-sprint-2026-sf"
     }
   ],
-  "sweepCursor": 16
+  "sweepCursor": 24
 }

@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-03T13:05:00-08:00",
+  "sweptAt": "2026-12-04T01:05:00-08:00",
   "items": [
     {
       "kind": "event",
@@ -122,24 +122,6 @@
       "opens": null,
       "note": "Applications for Batch 4 are closed; no date given for the next batch. $250k investment on an uncapped SAFE for pre-seed and seed AI companies. The Summit and Demo Day are in San Francisco.",
       "sourceUrl": "https://aigrant.com/"
-    },
-    {
-      "kind": "event",
-      "title": "VapiCon 2026",
-      "url": "https://vapi.ai/vapicon-2026",
-      "start": "2026-11-11T08:30:00-08:00",
-      "end": "2026-11-12T18:00:00-08:00",
-      "dateOnly": true,
-      "city": "San Francisco",
-      "venue": "Festival Pavilion at Fort Mason, 2 Marina Blvd",
-      "organizer": "Vapi",
-      "type": "conference",
-      "note": "Two-day voice AI conference for engineering and product leaders building voice agents. Ticketed; prices are not listed in the page text.",
-      "access": {
-        "kind": "ticket"
-      },
-      "foundVia": "Cerebral Valley events page",
-      "sourceUrl": "https://cerebralvalley.ai/events"
     },
     {
       "kind": "program",
@@ -488,7 +470,23 @@
       },
       "foundVia": "AWS Builder Center post",
       "sourceUrl": "https://builder.aws.com/content/3HlRySejrZdlarJb4mQqSgZFKo8/winter-hack-christmas-new-year-edition"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-03",
+      "title": "Founders, Inc. held Blueprint II Demo Day in San Francisco",
+      "body": "Founders from the Blueprint II cohort presented what they built over the 10-week hardware-focused program.",
+      "url": "https://luma.com/finc-demoday",
+      "org": "Founders, Inc."
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-02",
+      "title": "Berkeley StEP held its Fall 2026 Showcase Day at Chou Hall",
+      "body": "Student founder teams from the 10-week Berkeley StEP incubator, run with the Berkeley Haas Entrepreneurship Program, presented at the end of the fall cohort.",
+      "url": "https://luma.com/wuzxzxtw",
+      "org": "Berkeley StEP"
     }
   ],
-  "sweepCursor": 0
+  "sweepCursor": 8
 }

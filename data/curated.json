@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-12T00:55:00-08:00",
+  "sweptAt": "2026-12-12T12:56:00-08:00",
   "items": [
     {
       "kind": "event",
@@ -23,12 +23,12 @@
     },
     {
       "kind": "program",
-      "name": "Y Combinator — Winter 2027 batch",
+      "name": "Y Combinator — Spring 2027 batch",
       "org": "Y Combinator",
       "url": "https://www.ycombinator.com/apply",
-      "status": "rolling",
-      "deadline": null,
-      "note": "On-time deadline passed Nov 2 at 8pm PT; YC still considers late applications but cannot promise when it will reply. On-time applicants hear back by Dec 11. Batch runs January–March in San Francisco.",
+      "status": "open",
+      "deadline": "2027-02-15T20:00:00-08:00",
+      "note": "YC is accepting applications for the Spring 2027 batch, which runs March to June in San Francisco. Apply by February 15 at 8pm PT to hear back by March 5; later applications are still considered, with no promised reply date.",
       "sourceUrl": "https://www.ycombinator.com/apply"
     },
     {
@@ -502,5 +502,5 @@
       "org": "Theory Ventures"
     }
   ],
-  "sweepCursor": 16
+  "sweepCursor": 24
 }

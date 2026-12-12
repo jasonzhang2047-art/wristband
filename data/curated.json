@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-11T12:55:00-08:00",
+  "sweptAt": "2026-12-12T00:55:00-08:00",
   "items": [
     {
       "kind": "event",
@@ -484,7 +484,23 @@
       "body": "OpenAI and Cerebral Valley held an application-only hackathon on December 10 for developers building plugin experiences for ChatGPT. Prizes included $1,000,000 in OpenAI API credits, and finalists pitched to the OpenAI team and VCs.",
       "url": "https://cerebralvalley.ai/e/openai-built-for-chatgpt-sf-hackathon",
       "org": "OpenAI · Cerebral Valley"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-11",
+      "title": "HackerSquad and AWS Builder Loft ran Durable Agents Hack Day in San Francisco",
+      "body": "A one-day hackathon at AWS Builder Loft on building agents that recover from crashes, timeouts and slow human approvals and finish their work. Diagrid, Nasiko, Neo4j and CrewAI co-hosted.",
+      "url": "https://luma.com/sf-2pgv",
+      "org": "HackerSquad"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-11",
+      "title": "Theory Ventures ran its second Great Business Bake Off agent hackathon in San Francisco",
+      "body": "Teams and their AI agents had five hours to run a simulated bakery for the highest profit. MotherDuck, LanceDB and Sail Research co-hosted.",
+      "url": "https://luma.com/bakeoff",
+      "org": "Theory Ventures"
     }
   ],
-  "sweepCursor": 8
+  "sweepCursor": 16
 }

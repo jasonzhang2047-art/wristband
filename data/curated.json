@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-14T01:10:00-08:00",
+  "sweptAt": "2026-12-14T12:58:00-08:00",
   "items": [
     {
       "kind": "event",
@@ -133,12 +133,6 @@
       "opens": null,
       "note": "Apply with what you are building for a chance at an invite to the Fort Mason campus in San Francisco and a first check. Founders, Inc. says it replies within a month; no deadline is given.",
       "sourceUrl": "https://f.inc/"
-    },
-    {
-      "kind": "event",
-      "url": "https://luma.com/band-ai-hacks-nov13-2026",
-      "foundVia": "Luma search for San Francisco hackathons",
-      "sourceUrl": "https://luma.com/band-ai-hacks-nov13-2026"
     },
     {
       "kind": "event",
@@ -478,7 +472,31 @@
       "body": "Teams and their AI agents had five hours to run a simulated bakery for the highest profit. MotherDuck, LanceDB and Sail Research co-hosted.",
       "url": "https://luma.com/bakeoff",
       "org": "Theory Ventures"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-12",
+      "title": "Durable Intelligence, Anthropic and Microsoft ran the Swarm Engineering Hackathon in Mountain View",
+      "body": "A one-day hackathon on multi-agent swarm engineering, the first event of Durable Intelligence's partnership with Anthropic. Participation required review of a short technical design document.",
+      "url": "https://luma.com/FrontierSwarms",
+      "org": "Durable Intelligence"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-12",
+      "title": "Claude Community and Tavily ran a Build Day in San Francisco",
+      "body": "A four-and-a-half-hour build day with Claude and Tavily web search, run at the same time by Claude Community ambassadors in ten US cities.",
+      "url": "https://luma.com/claude-exgt",
+      "org": "Claude Community"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-13",
+      "title": "Vercel, Factory and Orion ran Sleigh the Backlog in San Francisco",
+      "body": "A one-day hackathon where teams built software factories with Vercel and the Factory Droid SDK to clear backlog tasks.",
+      "url": "https://luma.com/sleigh",
+      "org": "Vercel"
     }
   ],
-  "sweepCursor": 8
+  "sweepCursor": 16
 }

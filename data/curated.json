@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-14T12:58:00-08:00",
+  "sweptAt": "2026-12-15T01:05:00-08:00",
   "items": [
     {
       "kind": "event",
@@ -205,14 +205,6 @@
       },
       "foundVia": "Web search (hackathon San Francisco December 2026)",
       "sourceUrl": "https://www.aihackforfreedom.org/apply.html"
-    },
-    {
-      "kind": "news",
-      "date": "2026-11-15",
-      "title": "Immerse the Bay 2026 XR hackathon wrapped at Stanford",
-      "body": "The Nov 13–15 XR hackathon at Stanford listed $5,800+ in cash prizes plus hardware and credits from Visko and ManageXR. Winning projects are marked in the Devpost gallery, including Moonbase Managed, Cloudbound and Story Bricks.",
-      "url": "https://immerse-the-bay-2026.devpost.com/project-gallery",
-      "org": "Immerse the Bay · Stanford"
     },
     {
       "kind": "program",
@@ -496,7 +488,23 @@
       "body": "A one-day hackathon where teams built software factories with Vercel and the Factory Droid SDK to clear backlog tasks.",
       "url": "https://luma.com/sleigh",
       "org": "Vercel"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-13",
+      "title": "Notte, smol machines and traceroot ran a Personal Agents Hackathon with Y Combinator in San Francisco",
+      "body": "A one-day hackathon on agents that handle personal chores such as paying bills and cancelling subscriptions. Entry went through a YC application, and the winning team's prize included office hours with YC general partner Jon Xu.",
+      "url": "https://luma.com/dfwf",
+      "org": "Notte"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-13",
+      "title": "B.E.L.L.E Community ran the IFM PAN 2 World Model Build Day in San Francisco",
+      "body": "A full-day hackathon where builders made tools and applications on IFM's PAN 2 world model, which simulates what happens next from a starting image and a prompt.",
+      "url": "https://luma.com/3gtnhmf6",
+      "org": "B.E.L.L.E Community"
     }
   ],
-  "sweepCursor": 16
+  "sweepCursor": 24
 }

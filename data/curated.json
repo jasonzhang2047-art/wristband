@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-15T13:05:00-08:00",
+  "sweptAt": "2026-12-16T00:55:00-08:00",
   "items": [
     {
       "kind": "event",
@@ -211,10 +211,10 @@
       "name": "StartX — Summer 2027 cohort",
       "org": "StartX (Stanford)",
       "url": "https://web.startx.com/",
-      "status": "soon",
-      "deadline": null,
-      "opens": "2026-12",
-      "note": "StartX says Summer 2027 applications open mid-December. For founders with a Stanford affiliation (students, alumni, faculty, staff).",
+      "status": "open",
+      "deadline": "2027-02-07T23:59:00-08:00",
+      "opens": null,
+      "note": "Summer 2027 applications are open; StartX says apply by Feb 7, 2027 (no time given). For founders with a Stanford affiliation (students, alumni, faculty, staff).",
       "sourceUrl": "https://web.startx.com/"
     },
     {
@@ -504,7 +504,23 @@
       "body": "A full-day hackathon where builders made tools and applications on IFM's PAN 2 world model, which simulates what happens next from a starting image and a prompt.",
       "url": "https://luma.com/3gtnhmf6",
       "org": "B.E.L.L.E Community"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-15",
+      "title": "Devnovate and AWS Builder Loft ran Agentic AI Hackathon 2.0 in San Francisco",
+      "body": "An 8-hour agentic AI hackathon at the AWS Builder Loft on Dec 15, hosted with Entire, the AISecEng Community and AISA.one.",
+      "url": "https://luma.com/12545fxr",
+      "org": "Devnovate"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-15",
+      "title": "Hexa held Demo Day for its San Francisco hacker house teams",
+      "body": "Teams from the Hexa Hacker House pitched live to investors at Hexa House in San Francisco on Dec 15; the season was supported by OpenAI, ElevenLabs and Rho.",
+      "url": "https://luma.com/0hb84y3a",
+      "org": "Hexa"
     }
   ],
-  "sweepCursor": 32
+  "sweepCursor": 0
 }

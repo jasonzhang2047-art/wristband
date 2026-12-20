@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-17T13:05:00-08:00",
+  "sweptAt": "2026-12-19T17:55:00-08:00",
   "items": [
     {
       "kind": "event",
@@ -534,7 +534,39 @@
       "body": "Fellows from the Homebrew AI Club demoed what they built this fall, and the fellowship presented its 2027 program.",
       "url": "https://luma.com/gzqrh5hn",
       "org": "Bell AI Fellowship"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-18",
+      "title": "Finch ai, Fetch.ai Innovation Lab and AWS Builder Loft ran AgentVerse Winterhack (Christmas Edition) in San Francisco",
+      "body": "A one-day hackathon at AWS Builder Loft where every team built and published agents on the Fetch.ai Agentic Marketplace.",
+      "url": "https://luma.com/finch-yeg0",
+      "org": "Finch ai"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-18",
+      "title": "BondHaus and AWS Builder Loft ran WinterHack 2026: Christmas and New Year Hackathon in San Francisco",
+      "body": "Hosted by Ayush Ojha at AWS Builder Loft on 525 Market St.",
+      "url": "https://luma.com/b4qr61m0",
+      "org": "BondHaus"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-18",
+      "title": "Meta Mafia and VentureDock held Demo Day #1 in Palo Alto",
+      "body": "The first edition of a recurring Bay Area demo day, where Meta and ex-Meta builders demoed working products live at 555 University Ave.",
+      "url": "https://luma.com/w8kexkid",
+      "org": "Meta Mafia"
+    },
+    {
+      "kind": "news",
+      "date": "2026-12-18",
+      "title": "Hack the Hood held its 2026 Winter Graduation in Oakland",
+      "body": "Students from the Build and Build.AI Fall 2026 cohorts presented their tech projects.",
+      "url": "https://luma.com/irs6opuj",
+      "org": "Hack the Hood"
     }
   ],
-  "sweepCursor": 16
+  "sweepCursor": 24
 }

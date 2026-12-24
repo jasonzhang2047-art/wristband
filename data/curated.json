@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-23T19:00:00-08:00",
+  "sweptAt": "2026-12-24T07:10:00-08:00",
   "items": [
     {
       "kind": "event",
@@ -248,22 +248,6 @@
       "body": "A one-day, in-person hackathon on Nov 24 asking builders to use AI to make something intentional, with $1,000 cash prizes from each of the four sponsors. Registration required host approval.",
       "url": "https://luma.com/32d8mqid",
       "org": "Pangram · Kino · Capy · Paper"
-    },
-    {
-      "kind": "news",
-      "date": "2026-11-23",
-      "title": "Multiplayer AI Hackathon at AWS Builder Loft in San Francisco",
-      "body": "A Thanksgiving-week hackathon on Nov 23 for building AI agents that act like characters, interacting with each other and with people in worlds the teams create.",
-      "url": "https://luma.com/finch-jd7i",
-      "org": "Finch.AI · Crewbase Collective"
-    },
-    {
-      "kind": "news",
-      "date": "2026-11-23",
-      "title": "Ayush Ojha and Sahar Mor (Bond AI) hosted Festiverse 2026: Diwali Hackathon in San Francisco",
-      "body": "A one-day hackathon in San Francisco on November 23, listed on Luma with Ayush Ojha and Sahar Mor of Bond AI among the hosts.",
-      "url": "https://luma.com/8z6smxkc",
-      "org": "Festiverse"
     },
     {
       "kind": "event",
@@ -577,5 +561,5 @@
       "org": "Supabase"
     }
   ],
-  "sweepCursor": 8
+  "sweepCursor": 16
 }

@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-24T07:10:00-08:00",
+  "sweptAt": "2026-12-24T18:56:46-08:00",
   "items": [
     {
       "kind": "event",
@@ -168,24 +168,6 @@
       "opens": null,
       "note": "Conviction says applications are open for the 7th cohort of Embed, its program for early AI-native founding teams, with rolling admissions. $250K investment on an uncapped MFN SAFE plus compute credits; includes an in-person retreat in San Francisco. No deadline given.",
       "sourceUrl": "https://embed.conviction.com/"
-    },
-    {
-      "kind": "event",
-      "title": "Silicon Valley Innovation Challenge 2026 — Finalists Showcase",
-      "url": "https://www.sjsu.edu/svic/",
-      "start": "2026-12-03",
-      "dateOnly": true,
-      "city": "San Jose",
-      "venue": "SJSU Student Union Ballroom",
-      "organizer": "San José State University",
-      "type": "school",
-      "note": "SJSU student innovation competition; finalist teams present at the showcase. SJSU says 2026 registration is open through YouNoodle.",
-      "access": {
-        "kind": "apply",
-        "labelOverride": "Register on YouNoodle"
-      },
-      "foundVia": "Campus search (SJSU)",
-      "sourceUrl": "https://apply.younoodle.com/showcase/competition/silicon_valley_innovation_challenge_2026"
     },
     {
       "kind": "event",
@@ -559,7 +541,86 @@
       "body": "The San Francisco session had 28 entries; Fork My Life, Roast Me Back and Founder Wars placed top three by vote and went on to the global final, which the Supabase team awarded to Goal Diggers from Austin.",
       "url": "https://supabase.com/builderday/city/san-francisco",
       "org": "Supabase"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/telem-prtl",
+      "foundVia": "Sparknify article on 2027 hackathons",
+      "sourceUrl": "https://www.sparknify.com/post/20261218-the-one-day-hackathon-en"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/jslnmugk",
+      "foundVia": "Bond community hackathon list",
+      "sourceUrl": "https://bondcommunity.ai/hackathons"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/platformcon-sf27",
+      "foundVia": "Bond community San Francisco list",
+      "sourceUrl": "https://bondcommunity.ai/san-francisco"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/674mvt1t",
+      "foundVia": "Bond community San Francisco list",
+      "sourceUrl": "https://bondcommunity.ai/san-francisco"
+    },
+    {
+      "kind": "event",
+      "title": "Robotics' First Exam",
+      "url": "https://roboticsfirstexam.com/",
+      "start": "2027-01-22",
+      "end": "2027-01-24",
+      "dateOnly": true,
+      "city": "San Francisco",
+      "venue": null,
+      "organizer": "Robotics' First Exam",
+      "type": "hackathon",
+      "note": "Three-day robotics hackathon with tracks for drone swarms, humanoids, quadrupeds, robot arms and multi-robot systems. Applications were due December 22; teams are notified by January 1. Teams not hosted in person can send remote submissions.",
+      "access": {
+        "kind": "closed",
+        "labelOverride": "Applications were due Dec 22"
+      },
+      "foundVia": "Web search (hackathon San Francisco January 2027)",
+      "sourceUrl": "https://roboticsfirstexam.com/apply"
+    },
+    {
+      "kind": "event",
+      "title": "OffScript — Bay Area Hackathon",
+      "url": "https://luma.com/76vrdyux",
+      "start": "2027-02-07T09:00:00-08:00",
+      "end": "2027-02-07T18:00:00-08:00",
+      "city": "San Francisco",
+      "venue": null,
+      "organizer": "OffScript",
+      "type": "hackathon",
+      "note": "Student-run, in-person hackathon; beginners welcome. Overall prizes of $1,000, $750 and $500. Exact venue to be confirmed.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Request to join · host approves"
+      },
+      "foundVia": "Bond community hackathon list",
+      "sourceUrl": "https://luma.com/76vrdyux"
+    },
+    {
+      "kind": "event",
+      "title": "open --preview",
+      "url": "https://luma.com/openpreview",
+      "start": "2027-03-25T08:30:00-07:00",
+      "end": "2027-03-25T19:30:00-07:00",
+      "city": "San Francisco",
+      "venue": "Shack15, Ferry Building",
+      "organizer": "Marc Baiza",
+      "type": "hackathon",
+      "note": "One-day event for the open-source AI community: an all-day hackathon on open models and agents plus lightning talks, ending with finalist demos and a reception.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Apply on Luma · host approves"
+      },
+      "foundVia": "Bond community hackathon list",
+      "sourceUrl": "https://luma.com/openpreview"
     }
   ],
-  "sweepCursor": 16
+  "sweepCursor": 24
 }

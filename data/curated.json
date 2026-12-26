@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-25T18:58:01-08:00",
+  "sweptAt": "2026-12-26T06:57:06-08:00",
   "items": [
     {
       "kind": "event",
@@ -166,27 +166,8 @@
       "status": "open",
       "deadline": null,
       "opens": null,
-      "note": "Conviction says applications are open for the 7th cohort of Embed, its program for early AI-native founding teams, with rolling admissions. $250K investment on an uncapped MFN SAFE plus compute credits; includes an in-person retreat in San Francisco. No deadline given.",
+      "note": "Conviction says applications are open for the 7th cohort of Embed, its program for early AI-native founding teams, with rolling admissions. $250K investment on an uncapped MFN SAFE plus compute credits; includes an in-person retreat in San Francisco. No deadline given. The page still lists a September retreat and November demo day, so check the dates with Conviction before applying.",
       "sourceUrl": "https://embed.conviction.com/"
-    },
-    {
-      "kind": "event",
-      "title": "AI Hack for Freedom IV",
-      "url": "https://www.aihackforfreedom.org/",
-      "start": "2026-12-02",
-      "end": "2026-12-04",
-      "dateOnly": true,
-      "city": "San Francisco",
-      "venue": "AI Freedom Lab",
-      "organizer": "AI Freedom Lab, with Human Rights Foundation and Presidio Bitcoin",
-      "type": "hackathon",
-      "note": "Three-day hackathon where teams led by activist captains build tools for human rights work. Prize pool of $25k paid in BTC.",
-      "access": {
-        "kind": "apply",
-        "labelOverride": "Apply on site"
-      },
-      "foundVia": "Web search (hackathon San Francisco December 2026)",
-      "sourceUrl": "https://www.aihackforfreedom.org/apply.html"
     },
     {
       "kind": "program",
@@ -536,9 +517,21 @@
     },
     {
       "kind": "event",
+      "title": "SearchHack 2.0",
       "url": "https://luma.com/telem-prtl",
+      "start": "2027-01-24T09:00:00-08:00",
+      "end": "2027-01-24T17:00:00-08:00",
+      "city": "San Francisco",
+      "venue": null,
+      "organizer": "Telem AI",
+      "type": "hackathon",
+      "note": "One-day hackathon for 200 builders on apps that search the live web. Cash prizes of $1,500, $1,000 and $500 plus Telem AI credits. Exact venue shared after approval.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Apply on Luma · host approves"
+      },
       "foundVia": "Sparknify article on 2027 hackathons",
-      "sourceUrl": "https://www.sparknify.com/post/20261218-the-one-day-hackathon-en"
+      "sourceUrl": "https://luma.com/telem-prtl"
     },
     {
       "kind": "event",
@@ -548,15 +541,39 @@
     },
     {
       "kind": "event",
+      "title": "PlatformCon Live Day - San Francisco",
       "url": "https://luma.com/platformcon-sf27",
+      "start": "2027-02-24T09:00:00-08:00",
+      "end": "2027-02-24T18:30:00-08:00",
+      "city": "San Francisco",
+      "venue": "Convene 100 Stockton, 40 O'Farrell St",
+      "organizer": "Platform Engineering",
+      "type": "conference",
+      "note": "Platform engineering conference. The organizer describes two days, PlatformCon and then AgenticCon, sold as a bundle; the Luma page lists February 24.",
+      "access": {
+        "kind": "ticket",
+        "labelOverride": "Paid ticket"
+      },
       "foundVia": "Bond community San Francisco list",
-      "sourceUrl": "https://bondcommunity.ai/san-francisco"
+      "sourceUrl": "https://luma.com/platformcon-sf27"
     },
     {
       "kind": "event",
+      "title": "Launch of the Efficient Intelligence Lab",
       "url": "https://luma.com/674mvt1t",
+      "start": "2027-01-05T13:00:00-08:00",
+      "end": "2027-01-05T19:00:00-08:00",
+      "city": "Stanford",
+      "venue": null,
+      "organizer": "Efficient Intelligence Lab, Stanford",
+      "type": "school",
+      "note": "Afternoon of research talks at Stanford, a fireside chat with John Hennessy and Jeetu Patel, and a reception. Spots are full; Luma is taking a waitlist.",
+      "access": {
+        "kind": "waitlist",
+        "labelOverride": "Full · join the waitlist"
+      },
       "foundVia": "Bond community San Francisco list",
-      "sourceUrl": "https://bondcommunity.ai/san-francisco"
+      "sourceUrl": "https://luma.com/674mvt1t"
     },
     {
       "kind": "event",
@@ -654,7 +671,115 @@
       },
       "foundVia": "Hack Club Bay Area list",
       "sourceUrl": "https://hack.telost.org"
+    },
+    {
+      "kind": "event",
+      "title": "Robotics Summit @ Stanford",
+      "url": "https://luma.com/srs",
+      "start": "2027-01-10T09:30:00-08:00",
+      "end": "2027-01-10T17:30:00-08:00",
+      "city": "Stanford",
+      "venue": "Stanford University",
+      "organizer": "Robotics Summit",
+      "type": "conference",
+      "note": "One-day summit on robotics and physical AI with founders, researchers and investors, plus a lunchtime poster session. Student tickets are sold at a lower price.",
+      "access": {
+        "kind": "ticket",
+        "labelOverride": "Paid ticket · host approves"
+      },
+      "foundVia": "AI Events Now San Francisco list",
+      "sourceUrl": "https://luma.com/srs"
+    },
+    {
+      "kind": "event",
+      "title": "MIL Launch Mixer",
+      "url": "https://luma.com/p7wn7bw4",
+      "start": "2027-01-05T17:30:00-08:00",
+      "end": "2027-01-05T20:30:00-08:00",
+      "city": "San Francisco",
+      "venue": "FiDi (venue shared with confirmed attendees)",
+      "organizer": "my intro list",
+      "type": "founder",
+      "note": "Co-founder mixer and laptop showcase for active founders and builders, after a short product demo.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Apply on Luma · host approves"
+      },
+      "foundVia": "Bond community San Francisco list",
+      "sourceUrl": "https://luma.com/p7wn7bw4"
+    },
+    {
+      "kind": "event",
+      "title": "Builders & Brews: Hack Edition San Francisco",
+      "url": "https://luma.com/builders-fuc1",
+      "start": "2027-01-21T18:00:00-08:00",
+      "end": "2027-01-21T21:00:00-08:00",
+      "city": "San Francisco",
+      "venue": null,
+      "organizer": "Tavily, Nebius and AI Valley",
+      "type": "hackathon",
+      "note": "Evening build session with team matching and optional demos, tied to the online Nebius AI Builder Hackathon on Devpost. All experience levels welcome.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Apply on Luma · host approves"
+      },
+      "foundVia": "AI Events Now San Francisco list",
+      "sourceUrl": "https://luma.com/builders-fuc1"
+    },
+    {
+      "kind": "event",
+      "title": "Physical AI Startup Pitch Competition by Sobremesa Agency",
+      "url": "https://luma.com/sobremesa-2ry1",
+      "start": "2027-03-16T16:30:00-07:00",
+      "end": "2027-03-16T21:00:00-07:00",
+      "city": "San Jose",
+      "venue": null,
+      "organizer": "Sobremesa Agency",
+      "type": "demo",
+      "note": "Seed to Series A physical AI startups pitch for three minutes to a jury of investors and operators, during NVIDIA GTC week. Independent of NVIDIA. Founders apply to pitch through a separate form on the page.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Apply on Luma · host approves"
+      },
+      "foundVia": "AI Events Now San Francisco list",
+      "sourceUrl": "https://luma.com/sobremesa-2ry1"
+    },
+    {
+      "kind": "event",
+      "title": "Innovation X Health: The Last Mile of AI Transformation",
+      "url": "https://luma.com/innovationxhealth-jan2027",
+      "start": "2027-01-10T09:00:00-08:00",
+      "end": "2027-01-10T19:00:00-08:00",
+      "city": "San Francisco",
+      "venue": null,
+      "organizer": "Decimal.health",
+      "type": "conference",
+      "note": "Summit on AI in healthcare for health leaders, founders and investors at the start of JPM Healthcare Week. The agenda is tentative.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Apply on Luma · host approves"
+      },
+      "foundVia": "AI Events Now San Francisco list",
+      "sourceUrl": "https://luma.com/innovationxhealth-jan2027"
+    },
+    {
+      "kind": "event",
+      "title": "AI Leaders Dinner @ Indigo",
+      "url": "https://www.baseten.co/resources/event/ai-leaders-dinner-indigo-san-francisco/",
+      "start": "2027-01-21T18:00:00-08:00",
+      "end": "2027-01-21T20:30:00-08:00",
+      "city": "San Francisco",
+      "venue": "Indigo",
+      "organizer": "Baseten",
+      "type": "founder",
+      "note": "Private dinner for founders and technical leaders building AI-native companies. Baseten says space is limited.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Register · host approves"
+      },
+      "foundVia": "Web search",
+      "sourceUrl": "https://www.baseten.co/resources/event/ai-leaders-dinner-indigo-san-francisco/"
     }
   ],
-  "sweepCursor": 0
+  "sweepCursor": 8
 }

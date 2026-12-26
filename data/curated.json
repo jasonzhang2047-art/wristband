@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-25T06:57:58-08:00",
+  "sweptAt": "2026-12-25T18:58:01-08:00",
   "items": [
     {
       "kind": "event",
@@ -612,7 +612,49 @@
       },
       "foundVia": "Bond community hackathon list",
       "sourceUrl": "https://luma.com/openpreview"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/g2ki3p8k",
+      "foundVia": "Luma hackathon collections calendar",
+      "sourceUrl": "https://luma.com/g2ki3p8k"
+    },
+    {
+      "kind": "event",
+      "title": "Sentinel Hacks",
+      "url": "https://www.sentinelhacks.tech/",
+      "start": "2027-01-23T08:00:00-08:00",
+      "end": "2027-01-23T20:00:00-08:00",
+      "city": "Sunnyvale",
+      "venue": "Llama Ventures, 880 W Maude Ave",
+      "organizer": "Sentinel Hacks (student-run)",
+      "type": "hackathon",
+      "note": "Free one-day hackathon for Bay Area high school students, run through an FTC robotics team. Beginners welcome; teams of 1 to 4. Each member of the winning team gets a Bambu Lab A1 mini printer. Schedule times are tentative.",
+      "access": {
+        "kind": "rsvp",
+        "labelOverride": "RSVP · high school students"
+      },
+      "foundVia": "Hack Club Bay Area list",
+      "sourceUrl": "https://www.sentinelhacks.tech/"
+    },
+    {
+      "kind": "event",
+      "title": "Telos Hacks",
+      "url": "https://hack.telost.org",
+      "start": "2027-04-17T09:00:00-07:00",
+      "end": "2027-04-18T13:00:00-07:00",
+      "city": "Bay Area",
+      "venue": null,
+      "organizer": "Telos Hacks",
+      "type": "hackathon",
+      "note": "Free 24-hour hackathon for high school students, planned for 200 hackers in teams of up to 4. The site lists a $20,000 prize pool and tracks for AI, web and apps, hardware, social impact and beginners. Exact venue to be announced.",
+      "access": {
+        "kind": "rsvp",
+        "labelOverride": "Register · high school students"
+      },
+      "foundVia": "Hack Club Bay Area list",
+      "sourceUrl": "https://hack.telost.org"
     }
   ],
-  "sweepCursor": 32
+  "sweepCursor": 0
 }

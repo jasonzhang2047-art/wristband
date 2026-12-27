@@ -999,12 +999,35 @@
     {
       "kind": "event",
       "url": "https://luma.com/auaweuji",
+      "title": "CES 2027 Extended: The Silicon Valley Innovation Sessions",
+      "start": "2027-01-10T14:00:00-08:00",
+      "end": "2027-01-10T19:00:00-08:00",
+      "city": "Santa Clara",
+      "venue": null,
+      "organizer": "Shenzhen InnoX",
+      "type": "founder",
+      "note": "Product showcase and talks on U.S. market entry and AI and hardware investment, for founders and investors after CES.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Register · host approves"
+      },
       "foundVia": "Bond community San Francisco list",
       "sourceUrl": "https://luma.com/auaweuji"
     },
     {
       "kind": "event",
       "url": "https://luma.com/9l4oz604",
+      "title": "Bay Area Voice AI Happy Hour: Paper Reading and Tech Share",
+      "start": "2026-12-31T18:30:00-08:00",
+      "end": "2026-12-31T20:30:00-08:00",
+      "city": "Santa Clara",
+      "venue": "Hacker Dojo",
+      "organizer": "Hacker Dojo",
+      "type": "builder",
+      "note": "Speech and audio AI paper readings led by the authors, plus project demos. Runs every other Thursday, in person and online. This date is New Year's Eve, so check the event page before going.",
+      "access": {
+        "kind": "rsvp"
+      },
       "foundVia": "Bond community San Francisco list",
       "sourceUrl": "https://luma.com/9l4oz604"
     }

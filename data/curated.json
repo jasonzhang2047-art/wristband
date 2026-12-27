@@ -783,18 +783,53 @@
     {
       "kind": "event",
       "url": "https://luma.com/47c7gmk2",
+      "title": "Longevity Biotech Pitch Day — JPM",
+      "start": "2027-01-09T15:00:00-08:00",
+      "end": "2027-01-09T19:00:00-08:00",
+      "city": "San Francisco",
+      "organizer": "Longevity Investor Network & Lifespan Research Institute",
+      "type": "demo",
+      "note": "Selected longevity startups pitch during JPM week. Tickets are $25 to $50; the venue is shared after registration.",
+      "access": {
+        "kind": "ticket",
+        "labelOverride": "$25–$50"
+      },
       "foundVia": "Gary's Guide listing",
       "sourceUrl": "https://luma.com/47c7gmk2"
     },
     {
       "kind": "event",
       "url": "https://luma.com/xvci3m3m",
+      "title": "Capital Connections – Investor Speed Dating",
+      "start": "2027-01-12T09:00:00-08:00",
+      "end": "2027-01-12T12:00:00-08:00",
+      "city": "San Francisco",
+      "venue": "Hawthorn SF Nightclub and Lounge",
+      "organizer": "Catalyze & ScaleSpark",
+      "type": "vc",
+      "note": "Investor registration for short one-on-one meetings with early-stage healthcare startups during JPM Healthcare Week.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Register · host approves"
+      },
       "foundVia": "Gary's Guide listing",
       "sourceUrl": "https://luma.com/xvci3m3m"
     },
     {
       "kind": "event",
       "url": "https://luma.com/artifi-lwfv",
+      "title": "Sergey Levine: Long Horizon Sessions",
+      "start": "2027-01-12T17:30:00-08:00",
+      "end": "2027-01-12T21:00:00-08:00",
+      "city": "San Francisco",
+      "venue": "Founders, Inc. | San Francisco Lab",
+      "organizer": "Encord",
+      "type": "builder",
+      "note": "Invite-only fireside with Sergey Levine, co-founder of Physical Intelligence and UC Berkeley professor. The series grew out of Encord's Physical AI conference.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Register · host approves"
+      },
       "foundVia": "Gary's Guide listing",
       "sourceUrl": "https://luma.com/artifi-lwfv"
     },
@@ -813,12 +848,31 @@
     {
       "kind": "event",
       "url": "https://luma.com/ru9xw76u",
+      "title": "BioPioneers: Builders, Backers & Biotech | JPM 2027",
+      "start": "2027-01-14T17:00:00-08:00",
+      "end": "2027-01-14T19:00:00-08:00",
+      "city": "San Francisco",
+      "organizer": "BioPioneers",
+      "type": "founder",
+      "note": "Happy hour during JPM Week for founders, operators, scientists and investors in biotech, techbio and healthcare.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Register · host approves"
+      },
       "foundVia": "Gary's Guide listing",
       "sourceUrl": "https://luma.com/ru9xw76u"
     },
     {
       "kind": "event",
       "url": "https://luma.com/the-2b10",
+      "title": "Growth Equity Dinner No. 1",
+      "start": "2027-01-26T18:00:00-08:00",
+      "city": "Redwood City",
+      "type": "vc",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Register · host approves"
+      },
       "foundVia": "Gary's Guide listing",
       "sourceUrl": "https://luma.com/the-2b10"
     },
@@ -837,6 +891,14 @@
     {
       "kind": "event",
       "url": "https://luma.com/sobackend",
+      "title": "we're so back(end), SF",
+      "start": "2027-02-10T09:00:00-08:00",
+      "city": "San Francisco",
+      "type": "builder",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Register · host approves"
+      },
       "foundVia": "Gary's Guide listing",
       "sourceUrl": "https://luma.com/sobackend"
     },
@@ -879,6 +941,15 @@
     {
       "kind": "event",
       "url": "https://luma.com/apollohouse2027",
+      "title": "Apollo House 2027",
+      "start": "2027-01-12T17:00:00-08:00",
+      "city": "San Francisco",
+      "organizer": "StartUp Health",
+      "type": "founder",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Register · host approves"
+      },
       "foundVia": "Gary's Guide listing",
       "sourceUrl": "https://luma.com/apollohouse2027"
     },

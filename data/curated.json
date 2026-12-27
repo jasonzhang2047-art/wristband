@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-26T06:57:06-08:00",
+  "sweptAt": "2026-12-26T18:59:54-08:00",
   "items": [
     {
       "kind": "event",
@@ -779,7 +779,115 @@
       },
       "foundVia": "Web search",
       "sourceUrl": "https://www.baseten.co/resources/event/ai-leaders-dinner-indigo-san-francisco/"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/47c7gmk2",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/47c7gmk2"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/xvci3m3m",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/xvci3m3m"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/artifi-lwfv",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/artifi-lwfv"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/r6ce95mk",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/r6ce95mk"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/hcademoday",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/hcademoday"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/ru9xw76u",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/ru9xw76u"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/the-2b10",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/the-2b10"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/iqpjc7ye",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/iqpjc7ye"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/Palo-Alto-JAN",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/Palo-Alto-JAN"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/sobackend",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/sobackend"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/Agentic_AI_2-16",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/Agentic_AI_2-16"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/nachon-t78w",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/nachon-t78w"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/pitchroastsfapril",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/pitchroastsfapril"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/f5llf6ae",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/f5llf6ae"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/alignment-summit-2027-founders",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/alignment-summit-2027-founders"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/genztea-p2y4",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/genztea-p2y4"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/apollohouse2027",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/apollohouse2027"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/biodefense",
+      "foundVia": "Gary's Guide listing",
+      "sourceUrl": "https://luma.com/biodefense"
     }
   ],
-  "sweepCursor": 8
+  "sweepCursor": 16
 }

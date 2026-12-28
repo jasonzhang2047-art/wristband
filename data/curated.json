@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-27T06:56:51-08:00",
+  "sweptAt": "2026-12-27T18:57:51-08:00",
   "items": [
     {
       "kind": "event",
@@ -179,24 +179,6 @@
       "opens": null,
       "note": "Summer 2027 applications are open; StartX says apply by Feb 7, 2027 (no time given). For founders with a Stanford affiliation (students, alumni, faculty, staff).",
       "sourceUrl": "https://web.startx.com/"
-    },
-    {
-      "kind": "event",
-      "title": "Hackallax: Presented by Parallax & Anthropic",
-      "url": "https://cerebralvalley.ai/e/parallax-sf-hackathon",
-      "start": "2026-12-05T09:00:00-08:00",
-      "end": "2026-12-06T17:00:00-08:00",
-      "city": "San Francisco",
-      "venue": "Parallax factory",
-      "organizer": "Anthropic & Parallax",
-      "type": "hackathon",
-      "note": "Two-day in-person hardware hackathon at the Parallax factory using its fabrication equipment. Challenges: build an air-powered motor or a freestyle build. Maximum team size is five; prizes include Bambu Lab H2S 3D printers and Claude API credits. Sponsored by Founders Fund, Lux Capital, Diffusion and Eclipse.",
-      "access": {
-        "kind": "apply",
-        "labelOverride": "Apply · host approves"
-      },
-      "foundVia": "Web search (Anthropic hackathon San Francisco December 2026)",
-      "sourceUrl": "https://cerebralvalley.ai/e/parallax-sf-hackathon"
     },
     {
       "kind": "event",
@@ -1030,7 +1012,25 @@
       },
       "foundVia": "Bond community San Francisco list",
       "sourceUrl": "https://luma.com/9l4oz604"
+    },
+    {
+      "kind": "event",
+      "title": "Interrupt 27: The Agent Conference by LangChain",
+      "url": "https://interrupt.langchain.com/",
+      "start": "2027-03-24T07:30:00-07:00",
+      "end": "2027-03-25T17:45:00-07:00",
+      "city": "San Francisco",
+      "venue": "Fort Mason, 2 Marina Blvd",
+      "organizer": "LangChain",
+      "type": "conference",
+      "note": "Two-day conference on building and running AI agents, with main stage sessions and hands-on workshops. Passes are $1,199 now that early bird pricing has ended, first come, first served and non-refundable.",
+      "access": {
+        "kind": "ticket",
+        "labelOverride": "Ticket · $1,199"
+      },
+      "foundVia": "Web search (Harrison Chase, LangChain)",
+      "sourceUrl": "https://interrupt.langchain.com/"
     }
   ],
-  "sweepCursor": 24
+  "sweepCursor": 32
 }

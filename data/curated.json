@@ -1035,7 +1035,19 @@
       "kind": "event",
       "url": "https://luma.com/sprkf0b5",
       "foundVia": "Bond AI conference calendar",
-      "sourceUrl": "https://luma.com/sprkf0b5"
+      "sourceUrl": "https://luma.com/sprkf0b5",
+      "title": "Qwensday SF",
+      "start": "2027-01-20T13:30:00-08:00",
+      "end": "2027-01-20T18:30:00-08:00",
+      "city": "San Francisco",
+      "venue": null,
+      "organizer": "Alibaba Cloud · Qwen",
+      "type": "builder",
+      "note": "Afternoon of Qwen updates and talks from teams, creators and developers building with Qwen models. Seats are limited; the address is shared after registration.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Request to join · host approves"
+      }
     }
   ],
   "sweepCursor": 0

@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-28T18:56:24-08:00",
+  "sweptAt": "2026-12-29T06:56:36-08:00",
   "items": [
     {
       "kind": "event",
@@ -463,7 +463,20 @@
     },
     {
       "kind": "event",
+      "title": "HACK THE MEMORY",
       "url": "https://luma.com/6dpnq6rm",
+      "start": "2027-01-08T12:00:00-08:00",
+      "end": "2027-01-08T21:30:00-08:00",
+      "dateOnly": true,
+      "city": "San Francisco",
+      "venue": "AWS Builder Loft",
+      "organizer": "Devnovate",
+      "type": "hackathon",
+      "note": "One-day AI memory hackathon with Cognee as partner. The description gives 9:30 AM to 7 PM, while the Luma header shows noon to 9:30 PM, so confirm the start time with the host.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Apply on Luma · host approves"
+      },
       "foundVia": "Web search (AGI House / agentic hackathon query)",
       "sourceUrl": "https://luma.com/6dpnq6rm"
     },
@@ -1053,7 +1066,78 @@
       "opens": null,
       "note": "Three-month live-in programs based in San Francisco, with houses in other cities. The founder residency includes a $120k SAFE, investor introductions and a demo day; the explorer residency is for earlier ideas and charges a monthly fee. Apply online; no deadline is posted.",
       "sourceUrl": "https://www.livetheresidency.com/"
+    },
+    {
+      "kind": "event",
+      "title": "Abridge Hackathon: Building Together for Every Moment of Care",
+      "url": "https://cerebralvalley.ai/e/abridge-sf-hackathon",
+      "start": "2027-02-06T09:00:00-08:00",
+      "end": "2027-02-06T22:00:00-08:00",
+      "city": "San Francisco",
+      "venue": null,
+      "organizer": "Abridge",
+      "type": "hackathon",
+      "note": "One-day, in-person healthcare AI hackathon for clinician builders, engineers and ML scientists. Teams of up to two. Everyone must apply, and approved applicants must confirm attendance.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Apply · host approves"
+      },
+      "foundVia": "Web search (February hackathons)",
+      "sourceUrl": "https://cerebralvalley.ai/e/abridge-sf-hackathon"
+    },
+    {
+      "kind": "event",
+      "title": "Judgement Day: Founders demo, executives and investors judge",
+      "url": "https://luma.com/judgement-day-founders-demo-executives-a-308e",
+      "start": "2027-01-28T17:00:00-08:00",
+      "end": "2027-01-28T20:00:00-08:00",
+      "city": "San Francisco",
+      "venue": "Frontier Tower, 995 Market Street",
+      "organizer": "Frontier Tower SF",
+      "type": "demo",
+      "note": "Founders give a 2-minute pitch and take 4 minutes of Q&A focused on go-to-market. Message the hosts to demo a product.",
+      "access": {
+        "kind": "rsvp"
+      },
+      "foundVia": "Just Move to SF events list",
+      "sourceUrl": "https://luma.com/judgement-day-founders-demo-executives-a-308e"
+    },
+    {
+      "kind": "event",
+      "title": "Rock Health JPM Happy Hour 2027",
+      "url": "https://luma.com/wfu91hra",
+      "start": "2027-01-11T17:00:00-08:00",
+      "end": "2027-01-11T20:00:00-08:00",
+      "city": "San Francisco",
+      "venue": "Pagan Idol",
+      "organizer": "Rock Health",
+      "type": "vc",
+      "note": "Digital health networking for innovators, investors, executives and founders. 21+ with photo ID; a confirmed RSVP is required for entry.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "RSVP by Jan 4 · host approves"
+      },
+      "foundVia": "Just Move to SF events list",
+      "sourceUrl": "https://luma.com/wfu91hra"
+    },
+    {
+      "kind": "event",
+      "title": "AUTONOMOUS: The Future of Robotics & Physical AI",
+      "url": "https://autonomousfuture.co/register/",
+      "start": "2027-04-13T08:00:00-07:00",
+      "end": "2027-04-14T18:00:00-07:00",
+      "city": "San Francisco",
+      "venue": "Pier 27, The Embarcadero",
+      "organizer": "AUTONOMOUS",
+      "type": "conference",
+      "note": "Two-day robotics and physical AI conference. Early bird pricing ends January 15: $799 standard, $699 startup or academia. The Luma page is only an interest list and is not valid for entry.",
+      "access": {
+        "kind": "ticket",
+        "labelOverride": "Paid ticket"
+      },
+      "foundVia": "Just Move to SF events list",
+      "sourceUrl": "https://luma.com/ztr6omm3"
     }
   ],
-  "sweepCursor": 8
+  "sweepCursor": 16
 }

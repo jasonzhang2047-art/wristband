@@ -1129,13 +1129,37 @@
     },
     {
       "kind": "event",
+      "title": "SF Enterprise Hackathon 3.0",
       "url": "https://luma.com/7mabba7v",
+      "start": "2027-01-21T09:30:00-08:00",
+      "end": "2027-01-21T19:00:00-08:00",
+      "city": "San Francisco",
+      "venue": "AWS Builder Loft",
+      "organizer": "Devnovate",
+      "type": "hackathon",
+      "note": "Full-day, in-person hackathon on enterprise technology built with AI, 9:30 AM to 7 PM at the AWS Builder Loft.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Request to join · host approves"
+      },
       "foundVia": "FindHackathons San Francisco list",
       "sourceUrl": "https://luma.com/7mabba7v"
     },
     {
       "kind": "event",
+      "title": "1Password Cupid Agenthon",
       "url": "https://luma.com/1Password-Agents-Cupid-Agenthon",
+      "start": "2027-02-13T10:00:00-08:00",
+      "end": "2027-02-13T19:00:00-08:00",
+      "city": "San Francisco",
+      "venue": null,
+      "organizer": "1Password Developers",
+      "type": "hackathon",
+      "note": "One-day, in-person Valentine's-themed hackathon: build an AI agent that plans a surprise, finds a gift or gets a group together, then demo it.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Request to join · host approves"
+      },
       "foundVia": "FindHackathons San Francisco list",
       "sourceUrl": "https://luma.com/1Password-Agents-Cupid-Agenthon"
     },
@@ -1144,12 +1168,6 @@
       "url": "https://luma.com/shlbmyrn",
       "foundVia": "FindHackathons San Francisco list",
       "sourceUrl": "https://luma.com/shlbmyrn"
-    },
-    {
-      "kind": "event",
-      "url": "https://luma.com/livekit-tbte",
-      "foundVia": "Bond AI San Francisco events list",
-      "sourceUrl": "https://luma.com/livekit-tbte"
     },
     {
       "kind": "event",

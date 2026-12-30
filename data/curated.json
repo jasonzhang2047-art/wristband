@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-29T06:56:36-08:00",
+  "sweptAt": "2026-12-29T18:57:50-08:00",
   "items": [
     {
       "kind": "event",
@@ -1137,7 +1137,13 @@
       },
       "foundVia": "Just Move to SF events list",
       "sourceUrl": "https://luma.com/ztr6omm3"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/6f2oalh4",
+      "foundVia": "Token Relay events list",
+      "sourceUrl": "https://luma.com/6f2oalh4"
     }
   ],
-  "sweepCursor": 16
+  "sweepCursor": 24
 }

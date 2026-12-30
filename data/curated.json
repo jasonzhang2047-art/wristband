@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-29T18:57:50-08:00",
+  "sweptAt": "2026-12-30T06:55:59-08:00",
   "items": [
     {
       "kind": "event",
@@ -133,24 +133,6 @@
       "opens": null,
       "note": "Apply with what you are building for a chance at an invite to the Fort Mason campus in San Francisco and a first check. Founders, Inc. says it replies within a month; no deadline is given.",
       "sourceUrl": "https://f.inc/"
-    },
-    {
-      "kind": "event",
-      "title": "Own Your Intelligence",
-      "url": "https://www.langchain.com/own-your-intelligence-exploratorium",
-      "start": "2026-12-08T18:00:00-08:00",
-      "end": "2026-12-08T21:00:00-08:00",
-      "city": "San Francisco",
-      "venue": "Fisher Bay Observatory Gallery and Terrace, Exploratorium, Pier 15",
-      "organizer": "LangChain",
-      "type": "builder",
-      "note": "Free evening event hosted by LangChain with Harrison Chase speaking; more speakers to be announced. Space is limited and registrations are approved by LangChain.",
-      "access": {
-        "kind": "apply",
-        "labelOverride": "Request a spot"
-      },
-      "foundVia": "Web search for Harrison Chase / LangChain events",
-      "sourceUrl": "https://www.langchain.com/own-your-intelligence-exploratorium"
     },
     {
       "kind": "event",
@@ -575,10 +557,11 @@
       "venue": null,
       "organizer": "Robotics' First Exam",
       "type": "hackathon",
-      "note": "Three-day robotics hackathon with tracks for drone swarms, humanoids, quadrupeds, robot arms and multi-robot systems. Applications were due December 22; teams are notified by January 1. Teams not hosted in person can send remote submissions.",
+      "note": "Three-day robotics hackathon with tracks for drone swarms, humanoids, quadrupeds, robot arms and multi-robot systems. Applications were extended to January 1, 2027 at 11:59 p.m. AoE (3:59 a.m. PT on January 2). Apply alone or as a team of up to four. Teams not hosted in person can send remote submissions.",
       "access": {
-        "kind": "closed",
-        "labelOverride": "Applications were due Dec 22"
+        "kind": "apply",
+        "labelOverride": "Apply by Jan 1 (AoE)",
+        "deadline": "2027-01-01T23:59:00-12:00"
       },
       "foundVia": "Web search (hackathon San Francisco January 2027)",
       "sourceUrl": "https://roboticsfirstexam.com/apply"
@@ -1143,7 +1126,49 @@
       "url": "https://luma.com/6f2oalh4",
       "foundVia": "Token Relay events list",
       "sourceUrl": "https://luma.com/6f2oalh4"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/7mabba7v",
+      "foundVia": "FindHackathons San Francisco list",
+      "sourceUrl": "https://luma.com/7mabba7v"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/1Password-Agents-Cupid-Agenthon",
+      "foundVia": "FindHackathons San Francisco list",
+      "sourceUrl": "https://luma.com/1Password-Agents-Cupid-Agenthon"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/shlbmyrn",
+      "foundVia": "FindHackathons San Francisco list",
+      "sourceUrl": "https://luma.com/shlbmyrn"
+    },
+    {
+      "kind": "event",
+      "url": "https://luma.com/livekit-tbte",
+      "foundVia": "Bond AI San Francisco events list",
+      "sourceUrl": "https://luma.com/livekit-tbte"
+    },
+    {
+      "kind": "event",
+      "title": "Put It on the Agent’s Tab: YC B2B Agentic Commerce Hackathon",
+      "url": "https://getlago.com/blog/agents-tab-hackathon",
+      "start": "2027-02-28T08:00:00-08:00",
+      "end": "2027-02-28T20:00:00-08:00",
+      "city": "San Francisco",
+      "venue": "Y Combinator",
+      "organizer": "Lago and Formance",
+      "type": "hackathon",
+      "note": "Twelve-hour, in-person hackathon on agents that buy and sell software for companies. Hosted by Lago and Formance with support from OpenAI and Ramp. Applications are not open yet; the page says they open soon.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Applications open soon"
+      },
+      "foundVia": "FindHackathons San Francisco list",
+      "sourceUrl": "https://getlago.com/blog/agents-tab-hackathon"
     }
   ],
-  "sweepCursor": 24
+  "sweepCursor": 32
 }

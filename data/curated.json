@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2026-12-30T18:55:12-08:00",
+  "sweptAt": "2026-12-31T06:56:11-08:00",
   "items": [
     {
       "kind": "event",
@@ -1203,7 +1203,25 @@
       },
       "foundVia": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/"
+    },
+    {
+      "kind": "event",
+      "title": "13Hacks 2027",
+      "url": "https://13hacks.org/",
+      "start": "2027-01-22T08:00:00-08:00",
+      "end": "2027-01-24T17:00:00-08:00",
+      "city": "Berkeley",
+      "venue": "Krutch Auditorium, 2601 Warring St",
+      "organizer": "United Sikh Movement",
+      "type": "hackathon",
+      "note": "Three-day student hackathon at UC Berkeley, open to all students and majors; you do not need to be Sikh or know how to code. Costs $35 including meals, with scholarships available. The site lists $10,000 in prizes. Not overnight; travel and lodging are not covered.",
+      "access": {
+        "kind": "apply",
+        "labelOverride": "Applications open · $35 · students"
+      },
+      "foundVia": "Post by United Sikh Movement on Threads",
+      "sourceUrl": "https://13hacks.org/"
     }
   ],
-  "sweepCursor": 0
+  "sweepCursor": 8
 }

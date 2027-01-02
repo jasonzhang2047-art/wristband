@@ -1,6 +1,6 @@
 {
   "_note": "Written by the scheduled web & social sweep (and by hand). Every item needs a sourceUrl that was opened and checked. kinds: event (needs title+start+url, or just a Luma url), program (application windows), news (recaps, announcements), override (corrects a crawled event by id).",
-  "sweptAt": "2027-01-01T18:56:28-08:00",
+  "sweptAt": "2027-01-02T06:57:15-08:00",
   "items": [
     {
       "kind": "event",
@@ -144,12 +144,6 @@
       "opens": null,
       "note": "Apply with what you are building for a chance at an invite to the Fort Mason campus in San Francisco and a first check. Founders, Inc. says it replies within a month; no deadline is given.",
       "sourceUrl": "https://f.inc/"
-    },
-    {
-      "kind": "event",
-      "url": "https://luma.com/sf-2pgv",
-      "foundVia": "Bond community hackathon list",
-      "sourceUrl": "https://bondcommunity.ai/hackathons"
     },
     {
       "kind": "program",
@@ -526,10 +520,10 @@
       "venue": null,
       "organizer": "Robotics' First Exam",
       "type": "hackathon",
-      "note": "Three-day robotics hackathon with tracks for drone swarms, humanoids, quadrupeds, robot arms and multi-robot systems. Applications were extended to January 1, 2027 at 11:59 p.m. AoE (3:59 a.m. PT on January 2). Apply alone or as a team of up to four. Teams not hosted in person can send remote submissions.",
+      "note": "Three-day robotics hackathon with tracks for drone swarms, humanoids, quadrupeds, robot arms and multi-robot systems. Applications were due January 1, 2027 at 11:59 p.m. AoE (3:59 a.m. PT on January 2).",
       "access": {
-        "kind": "apply",
-        "labelOverride": "Apply by Jan 1 (AoE)",
+        "kind": "closed",
+        "labelOverride": "Applications closed Jan 1 (AoE)",
         "deadline": "2027-01-01T23:59:00-12:00"
       },
       "foundVia": "Web search (hackathon San Francisco January 2027)",
@@ -1298,7 +1292,61 @@
       "opens": null,
       "note": "Three-month program in San Francisco for founders without a cofounder. $100K investment on an uncapped MFN SAFE, plus 2.5% equity to participate. The site says apply by February 2027, with no exact day.",
       "sourceUrl": "https://solofounders.com/program"
+    },
+    {
+      "kind": "event",
+      "title": "AI Council 2027",
+      "url": "https://www.aicouncil.com/",
+      "start": "2027-03-23",
+      "end": "2027-03-24",
+      "dateOnly": true,
+      "city": "San Francisco",
+      "venue": "Palace Hotel",
+      "organizer": "AI Council",
+      "type": "conference",
+      "note": "Two-day conference for engineers, researchers and founders working on AI infrastructure.",
+      "access": {
+        "kind": "ticket"
+      },
+      "foundVia": "sanfranciscoaievents.com listing",
+      "sourceUrl": "https://www.aicouncil.com/"
+    },
+    {
+      "kind": "event",
+      "title": "San Francisco Alignment Workshop 2027",
+      "url": "https://www.far.ai/events/sf-aw-2027",
+      "start": "2027-04-24",
+      "end": "2027-04-25",
+      "dateOnly": true,
+      "city": "San Francisco",
+      "venue": null,
+      "organizer": "FAR.AI",
+      "type": "conference",
+      "note": "Workshop on AI safety and alignment for researchers and practitioners from industry, academia and government. By application, and ticketed.",
+      "access": {
+        "kind": "apply"
+      },
+      "foundVia": "sanfranciscoaievents.com listing",
+      "sourceUrl": "https://www.far.ai/events/sf-aw-2027"
+    },
+    {
+      "kind": "event",
+      "title": "Replay 2027",
+      "url": "https://replay.temporal.io/",
+      "start": "2027-05-17",
+      "end": "2027-05-19",
+      "dateOnly": true,
+      "city": "San Francisco",
+      "venue": "Moscone West",
+      "organizer": "Temporal",
+      "type": "conference",
+      "note": "Temporal's developer conference on AI engineering and durable execution, with workshops, talks and an afterparty. The call for speakers is open.",
+      "access": {
+        "kind": "ticket"
+      },
+      "foundVia": "sanfranciscoaievents.com listing",
+      "sourceUrl": "https://replay.temporal.io/"
     }
   ],
-  "sweepCursor": 32
+  "sweepCursor": 0
 }
